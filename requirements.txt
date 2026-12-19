@@ -4,3 +4,4 @@ albumentations
 opencv-python-headless
 pandas
 scikit-learn
+timm
