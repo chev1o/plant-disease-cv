@@ -1,0 +1,17 @@
+{
+  "data_root": "/content/data/plantvillage dataset/color",
+  "splits_dir": "splits",
+  "classes_path": "models/classes.json",
+  "output_dir": "/content/drive/MyDrive/plant-disease/artifacts/run_baseline",
+  "model_name": "efficientnet_b0",
+  "epochs_head": 3,
+  "epochs_finetune": 15,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0001,
+  "batch_size": 64,
+  "num_workers": 2,
+  "label_smoothing": 0.1,
+  "patience": 4,
+  "seed": 42,
+  "quick": false
+}
