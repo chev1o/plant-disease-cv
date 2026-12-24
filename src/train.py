@@ -97,7 +97,7 @@ def run_phase(phase_name, model, train_loader, val_loader, criterion, optimizer,
         print(f"[{phase_name}] epoch {epoch}/{epochs} | "
               f"train_loss: {train_loss:.4f} | val_loss: {val_loss:.4f} | "
               f"val_acc: {val_acc:.4f} | val_f1: {val_f1:.4f} | "
-              f"{time.time() - start:.0f}")
+              f"Time: {time.time() - start:.0f} sec")
 
         if val_f1 > best_f1:
             best_f1 = val_f1
